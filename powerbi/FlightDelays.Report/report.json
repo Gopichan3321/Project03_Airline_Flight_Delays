@@ -1,0 +1,268 @@
+{
+  "config": "{\"version\": \"5.43\", \"activeSectionIndex\": 0, \"linguisticSchemaSyncVersion\": 0, \"objects\": {}}",
+  "layoutOptimization": 0,
+  "sections": [
+    {
+      "name": "ReportSection1",
+      "displayName": "Overview",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720,
+      "config": "{}",
+      "filters": "[]",
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 15,
+          "z": 0,
+          "width": 720,
+          "height": 50,
+          "config": "{\"name\": \"7934fc4caca045368fa8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 15, \"z\": 0, \"width\": 720, \"height\": 50}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Flight Delay Overview - 2024\", \"textStyle\": {\"fontSize\": \"20pt\", \"fontWeight\": \"bold\", \"color\": \"#1F4E79\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 760,
+          "y": 20,
+          "z": 0,
+          "width": 250,
+          "height": 60,
+          "config": "{\"name\": \"b82f8cf26a4b48f5af4d\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 760, \"y\": 20, \"z\": 0, \"width\": 250, \"height\": 60}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_airline.airline\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"l\", \"Entity\": \"dim_airline\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"l\"}}, \"Property\": \"airline\"}, \"Name\": \"dim_airline.airline\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Airline'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1020,
+          "y": 20,
+          "z": 0,
+          "width": 240,
+          "height": 60,
+          "config": "{\"name\": \"68f1eb08f8a74ace9c90\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1020, \"y\": 20, \"z\": 0, \"width\": 240, \"height\": 60}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_date.season\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"dim_date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"season\"}, \"Name\": \"dim_date.season\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Season'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 90,
+          "z": 0,
+          "width": 240,
+          "height": 110,
+          "config": "{\"name\": \"3177aaf1c6624fa58dbc\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 90, \"z\": 0, \"width\": 240, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Total Flights\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Flights\"}, \"Name\": \"_Measures.Total Flights\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 270,
+          "y": 90,
+          "z": 0,
+          "width": 240,
+          "height": 110,
+          "config": "{\"name\": \"888c2dea03544c519790\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 270, \"y\": 90, \"z\": 0, \"width\": 240, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.OTP %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"OTP %\"}, \"Name\": \"_Measures.OTP %\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 520,
+          "y": 90,
+          "z": 0,
+          "width": 240,
+          "height": 110,
+          "config": "{\"name\": \"0ea0ca4fcb654765a8b2\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 520, \"y\": 90, \"z\": 0, \"width\": 240, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Avg Delay When Delayed (min)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Avg Delay When Delayed (min)\"}, \"Name\": \"_Measures.Avg Delay When Delayed (min)\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 770,
+          "y": 90,
+          "z": 0,
+          "width": 240,
+          "height": 110,
+          "config": "{\"name\": \"c9081b90600e486fa00f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 770, \"y\": 90, \"z\": 0, \"width\": 240, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Cancellation Rate %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Cancellation Rate %\"}, \"Name\": \"_Measures.Cancellation Rate %\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1020,
+          "y": 90,
+          "z": 0,
+          "width": 240,
+          "height": 110,
+          "config": "{\"name\": \"9d9b63d1171843d6a67a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1020, \"y\": 90, \"z\": 0, \"width\": 240, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Est. Passenger Hours Lost\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Est. Passenger Hours Lost\"}, \"Name\": \"_Measures.Est. Passenger Hours Lost\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 215,
+          "z": 0,
+          "width": 620,
+          "height": 240,
+          "config": "{\"name\": \"53995450456549abb5b9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 215, \"z\": 0, \"width\": 620, \"height\": 240}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.month\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.OTP %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"month\"}, \"Name\": \"dim_date.month\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"OTP %\"}, \"Name\": \"_Measures.OTP %\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'OTP % by month'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 650,
+          "y": 215,
+          "z": 0,
+          "width": 610,
+          "height": 240,
+          "config": "{\"name\": \"f2d9902fae5b46fa95f4\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 650, \"y\": 215, \"z\": 0, \"width\": 610, \"height\": 240}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"dim_airline.airline\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.OTP %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"l\", \"Entity\": \"dim_airline\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"l\"}}, \"Property\": \"airline\"}, \"Name\": \"dim_airline.airline\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"OTP %\"}, \"Name\": \"_Measures.OTP %\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"OTP %\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'OTP % by airline'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 465,
+          "z": 0,
+          "width": 420,
+          "height": 240,
+          "config": "{\"name\": \"d42598865ef74be49cb9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 465, \"z\": 0, \"width\": 420, \"height\": 240}}], \"singleVisual\": {\"visualType\": \"donutChart\", \"projections\": {\"Category\": [{\"queryRef\": \"fact_delay_causes.cause\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Delay Minutes by Cause\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"fact_delay_causes\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"cause\"}, \"Name\": \"fact_delay_causes.cause\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Delay Minutes by Cause\"}, \"Name\": \"_Measures.Delay Minutes by Cause\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Delay minutes by cause'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 450,
+          "y": 465,
+          "z": 0,
+          "width": 810,
+          "height": 240,
+          "config": "{\"name\": \"506585e5180d4111a2bc\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 450, \"y\": 465, \"z\": 0, \"width\": 810, \"height\": 240}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.month\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Cancellation Rate %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"month\"}, \"Name\": \"dim_date.month\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Cancellation Rate %\"}, \"Name\": \"_Measures.Cancellation Rate %\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Cancellation rate by month'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    },
+    {
+      "name": "ReportSection2",
+      "displayName": "Airports & Routes",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720,
+      "config": "{}",
+      "filters": "[]",
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 15,
+          "z": 0,
+          "width": 720,
+          "height": 50,
+          "config": "{\"name\": \"ee48aa4ff7424f32a456\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 15, \"z\": 0, \"width\": 720, \"height\": 50}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Airports & Routes\", \"textStyle\": {\"fontSize\": \"20pt\", \"fontWeight\": \"bold\", \"color\": \"#1F4E79\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 760,
+          "y": 20,
+          "z": 0,
+          "width": 250,
+          "height": 60,
+          "config": "{\"name\": \"e8671aaa1b31476081a6\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 760, \"y\": 20, \"z\": 0, \"width\": 250, \"height\": 60}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_airline.airline\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"l\", \"Entity\": \"dim_airline\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"l\"}}, \"Property\": \"airline\"}, \"Name\": \"dim_airline.airline\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Airline'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1020,
+          "y": 20,
+          "z": 0,
+          "width": 240,
+          "height": 60,
+          "config": "{\"name\": \"b82d85c8a85047cdb642\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1020, \"y\": 20, \"z\": 0, \"width\": 240, \"height\": 60}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_date.season\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"dim_date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"season\"}, \"Name\": \"dim_date.season\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Season'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 90,
+          "z": 0,
+          "width": 1240,
+          "height": 260,
+          "config": "{\"name\": \"003228cd21c540be96fc\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 90, \"z\": 0, \"width\": 1240, \"height\": 260}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"dim_airport.airport_code\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Delay Rate %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"a\", \"Entity\": \"dim_airport\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"a\"}}, \"Property\": \"airport_code\"}, \"Name\": \"dim_airport.airport_code\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Delay Rate %\"}, \"Name\": \"_Measures.Delay Rate %\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Delay Rate %\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Departure delay rate by origin airport'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 365,
+          "z": 0,
+          "width": 610,
+          "height": 340,
+          "config": "{\"name\": \"3677a018d8bb43f4b677\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 365, \"z\": 0, \"width\": 610, \"height\": 340}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_airport.city\"}, {\"queryRef\": \"dim_airport.region\"}, {\"queryRef\": \"_Measures.Total Flights\"}, {\"queryRef\": \"_Measures.OTP %\"}, {\"queryRef\": \"_Measures.Arrivals OTP %\"}, {\"queryRef\": \"_Measures.Avg Arrival Delay (min)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"a\", \"Entity\": \"dim_airport\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"a\"}}, \"Property\": \"city\"}, \"Name\": \"dim_airport.city\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"a\"}}, \"Property\": \"region\"}, \"Name\": \"dim_airport.region\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Flights\"}, \"Name\": \"_Measures.Total Flights\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"OTP %\"}, \"Name\": \"_Measures.OTP %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Arrivals OTP %\"}, \"Name\": \"_Measures.Arrivals OTP %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Avg Arrival Delay (min)\"}, \"Name\": \"_Measures.Avg Arrival Delay (min)\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Airport scorecard'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 640,
+          "y": 365,
+          "z": 0,
+          "width": 620,
+          "height": 340,
+          "config": "{\"name\": \"ec3a73729c9541b28e90\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 640, \"y\": 365, \"z\": 0, \"width\": 620, \"height\": 340}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"fact_flights.route\"}, {\"queryRef\": \"_Measures.Total Flights\"}, {\"queryRef\": \"_Measures.Delay Rate %\"}, {\"queryRef\": \"_Measures.Avg Delay When Delayed (min)\"}, {\"queryRef\": \"_Measures.Cancellation Rate %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fact_flights\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"route\"}, \"Name\": \"fact_flights.route\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Flights\"}, \"Name\": \"_Measures.Total Flights\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Delay Rate %\"}, \"Name\": \"_Measures.Delay Rate %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Avg Delay When Delayed (min)\"}, \"Name\": \"_Measures.Avg Delay When Delayed (min)\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Cancellation Rate %\"}, \"Name\": \"_Measures.Cancellation Rate %\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Flights\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Route performance'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    },
+    {
+      "name": "ReportSection3",
+      "displayName": "Time Patterns",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720,
+      "config": "{}",
+      "filters": "[]",
+      "ordinal": 2,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 15,
+          "z": 0,
+          "width": 720,
+          "height": 50,
+          "config": "{\"name\": \"8d365f8a37a443cbab14\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 15, \"z\": 0, \"width\": 720, \"height\": 50}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"When Do Delays Happen?\", \"textStyle\": {\"fontSize\": \"20pt\", \"fontWeight\": \"bold\", \"color\": \"#1F4E79\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 760,
+          "y": 20,
+          "z": 0,
+          "width": 250,
+          "height": 60,
+          "config": "{\"name\": \"31e1ccf8efee4ae1b226\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 760, \"y\": 20, \"z\": 0, \"width\": 250, \"height\": 60}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_airline.airline\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"l\", \"Entity\": \"dim_airline\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"l\"}}, \"Property\": \"airline\"}, \"Name\": \"dim_airline.airline\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Airline'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1020,
+          "y": 20,
+          "z": 0,
+          "width": 240,
+          "height": 60,
+          "config": "{\"name\": \"35b8125a8d36497e88ee\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1020, \"y\": 20, \"z\": 0, \"width\": 240, \"height\": 60}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_date.season\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"dim_date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"season\"}, \"Name\": \"dim_date.season\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Season'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 90,
+          "z": 0,
+          "width": 620,
+          "height": 300,
+          "config": "{\"name\": \"e0345bb662bf4f8bb23d\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 90, \"z\": 0, \"width\": 620, \"height\": 300}}], \"singleVisual\": {\"visualType\": \"pivotTable\", \"projections\": {\"Rows\": [{\"queryRef\": \"dim_date.weekday\", \"active\": true}], \"Columns\": [{\"queryRef\": \"fact_flights.time_of_day\"}], \"Values\": [{\"queryRef\": \"_Measures.Delay Rate %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"f\", \"Entity\": \"fact_flights\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"weekday\"}, \"Name\": \"dim_date.weekday\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"time_of_day\"}, \"Name\": \"fact_flights.time_of_day\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Delay Rate %\"}, \"Name\": \"_Measures.Delay Rate %\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Delay rate: weekday x time of day'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 650,
+          "y": 90,
+          "z": 0,
+          "width": 610,
+          "height": 300,
+          "config": "{\"name\": \"d0539f994b8647dea7e6\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 650, \"y\": 90, \"z\": 0, \"width\": 610, \"height\": 300}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"fact_flights.sched_dep_hour\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Delay Rate %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fact_flights\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"sched_dep_hour\"}, \"Name\": \"fact_flights.sched_dep_hour\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Delay Rate %\"}, \"Name\": \"_Measures.Delay Rate %\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"sched_dep_hour\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Delay rate by scheduled departure hour'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 400,
+          "z": 0,
+          "width": 620,
+          "height": 305,
+          "config": "{\"name\": \"371add013a254142991c\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 400, \"z\": 0, \"width\": 620, \"height\": 305}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"fact_flights.delay_category\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Total Flights\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fact_flights\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"delay_category\"}, \"Name\": \"fact_flights.delay_category\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Flights\"}, \"Name\": \"_Measures.Total Flights\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"delay_category\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Flights by delay category'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 650,
+          "y": 400,
+          "z": 0,
+          "width": 610,
+          "height": 305,
+          "config": "{\"name\": \"22aaefffc076429d80b0\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 650, \"y\": 400, \"z\": 0, \"width\": 610, \"height\": 305}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.season\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Weather Delay Minutes\"}, {\"queryRef\": \"_Measures.Late Aircraft Delay Minutes\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"season\"}, \"Name\": \"dim_date.season\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Weather Delay Minutes\"}, \"Name\": \"_Measures.Weather Delay Minutes\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Late Aircraft Delay Minutes\"}, \"Name\": \"_Measures.Late Aircraft Delay Minutes\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Weather vs knock-on delay minutes by season'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    }
+  ],
+  "filters": "[]"
+}
